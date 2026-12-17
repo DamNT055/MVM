@@ -1,4 +1,4 @@
-# Gas leak detection: YOLOv8m-seg ONNX model v1.1 (demo, 16/12/2026)
+# Gas leak detection: YOLOv8m-seg ONNX model v1.1
 
 One grey thermal image in; the gas objects out, each with a box, a confidence and a mask.
 v1.1 uses the same model file as v1 (`Deploy/yolo-v1`) and adds the notebook, the Python scripts and the C++ program.
