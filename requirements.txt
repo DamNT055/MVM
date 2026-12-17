@@ -1,0 +1,7 @@
+# Python 3.10+ (tested with Python 3.12.15 on Windows 11)
+# Tested versions: onnxruntime 1.32.0, opencv-python 5.1.0, numpy 2.5.2, matplotlib 3.11.2
+onnxruntime>=1.21      # NVIDIA GPU: onnxruntime-gpu[cuda,cudnn] instead (see python/README.md)
+opencv-python>=4.8
+numpy>=1.24
+matplotlib>=3.7        # notebook figures only
+jupyter                # to open inference_demo.ipynb

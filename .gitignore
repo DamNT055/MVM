@@ -1,0 +1,18 @@
+# Shared through Google Drive, not git (see README "Download")
+model/*.onnx
+data/test100.zip
+data/test100/
+
+# Windows build of the C++ program (450 MB); build it from cpp/
+bin/
+
+# Results of running the scripts, notebook and C++ program
+results/
+out/
+result.json
+result.png
+
+# Python and C++ build files
+__pycache__/
+.ipynb_checkpoints/
+build/

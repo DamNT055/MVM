@@ -1,0 +1,186 @@
+{
+ "onnx": "yolo_gas_1024.onnx",
+ "opset": 17,
+ "metadata": {
+  "model": "YOLOv8m-seg, input resized to 1024",
+  "version": "v1",
+  "date": "2026-12-16",
+  "conf": "0.5",
+  "nms_iou": "0.7",
+  "min_px": "50",
+  "overlap": "overlapping boxes merged into one object (enclosing box, union mask, highest confidence)",
+  "input": "grey float32 (1, 1, 512, 512), values 0-255",
+  "outputs": "boxes float32 (K, 4) x1 y1 x2 y2 px; scores float32 (K,); masks uint8 (K, 512, 512); mask uint8 (512, 512) union"
+ },
+ "io": {
+  "grey": [
+   [
+    1,
+    1,
+    512,
+    512
+   ],
+   "tensor(float)"
+  ],
+  "boxes": [
+   [
+    "objects",
+    4
+   ],
+   "tensor(float)"
+  ],
+  "scores": [
+   [
+    "objects"
+   ],
+   "tensor(float)"
+  ],
+  "masks": [
+   [
+    "objects",
+    512,
+    512
+   ],
+   "tensor(uint8)"
+  ],
+  "mask": [
+   [
+    512,
+    512
+   ],
+   "tensor(uint8)"
+  ]
+ },
+ "size_mb": 104.1,
+ "onnxruntime": "1.32.0",
+ "torch": "2.14.1+cu126",
+ "fps_cpu_batch1": 3.59,
+ "test100": {
+  "onnx_conf_0.5": {
+   "frames": 100,
+   "frames_with_object": 60,
+   "IoU": 97.03,
+   "P": 98.52,
+   "R": 98.46,
+   "top_score_min_median_max": [
+    0.935,
+    0.968,
+    0.986
+   ],
+   "objects_per_frame_max": 1
+  },
+  "same_pipeline_conf_0.25": {
+   "frames": 100,
+   "frames_with_object": 61,
+   "IoU": 97.06,
+   "P": 98.52,
+   "R": 98.49,
+   "top_score_min_median_max": [
+    0.477,
+    0.968,
+    0.986
+   ],
+   "objects_per_frame_max": 1
+  },
+  "parity_vs_ultralytics_conf_0.5": {
+   "frames": 100,
+   "object_count_differs": 0,
+   "max_box_diff_px": 0.0,
+   "max_score_diff": 0.0,
+   "union_px_differ_max": 0,
+   "union_px_differ_total": 0
+  }
+ },
+ "test_neg": {
+  "onnx_conf_0.5": {
+   "frames": 160,
+   "frames_with_object": 0,
+   "objects_per_frame_max": 0
+  },
+  "same_pipeline_conf_0.25": {
+   "frames": 160,
+   "frames_with_object": 0,
+   "objects_per_frame_max": 0
+  },
+  "parity_vs_ultralytics_conf_0.5": {
+   "frames": 160,
+   "object_count_differs": 0,
+   "max_box_diff_px": 0.0,
+   "max_score_diff": 0.0,
+   "union_px_differ_max": 0,
+   "union_px_differ_total": 0
+  }
+ },
+ "test": {
+  "onnx_conf_0.5": {
+   "frames": 160,
+   "frames_with_object": 154,
+   "IoU": 91.81,
+   "P": 95.97,
+   "R": 95.5,
+   "top_score_min_median_max": [
+    0.566,
+    0.963,
+    0.983
+   ],
+   "objects_per_frame_max": 7
+  },
+  "same_pipeline_conf_0.25": {
+   "frames": 160,
+   "frames_with_object": 156,
+   "IoU": 92.14,
+   "P": 95.93,
+   "R": 95.89,
+   "top_score_min_median_max": [
+    0.322,
+    0.963,
+    0.983
+   ],
+   "objects_per_frame_max": 7
+  },
+  "parity_vs_ultralytics_conf_0.5": {
+   "frames": 160,
+   "object_count_differs": 0,
+   "max_box_diff_px": 0.0,
+   "max_score_diff": 1e-05,
+   "union_px_differ_max": 0,
+   "union_px_differ_total": 0
+  }
+ },
+ "val": {
+  "onnx_conf_0.5": {
+   "frames": 148,
+   "frames_with_object": 146,
+   "IoU": 92.71,
+   "P": 96.01,
+   "R": 96.43,
+   "top_score_min_median_max": [
+    0.581,
+    0.964,
+    0.982
+   ],
+   "objects_per_frame_max": 4
+  },
+  "same_pipeline_conf_0.25": {
+   "frames": 148,
+   "frames_with_object": 146,
+   "IoU": 92.94,
+   "P": 95.97,
+   "R": 96.72,
+   "top_score_min_median_max": [
+    0.58,
+    0.964,
+    0.982
+   ],
+   "objects_per_frame_max": 5
+  },
+  "parity_vs_ultralytics_conf_0.5": {
+   "frames": 148,
+   "object_count_differs": 0,
+   "max_box_diff_px": 0.0,
+   "max_score_diff": 0.0,
+   "union_px_differ_max": 0,
+   "union_px_differ_total": 0
+  }
+ }
+}
